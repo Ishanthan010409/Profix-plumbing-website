@@ -39,13 +39,10 @@ A professional, responsive website for ProFix Plumbing & HVAC services, designed
 
 ## 📸 Screenshots
 
-<img src="css/Screenshots/home.png" width="400">
 <img src="css/Screenshots/hero.png" width="400">
 <img src="css/Screenshots/about.png" width="400">
 <img src="css/Screenshots/services.png" width="400">
-
-
-
+<img src="css/Screenshots/home.png" width="400">
 
 ## 🛠️ Technologies Used
 
