@@ -1,0 +1,22 @@
+.emergency-banner {
+    background: linear-gradient(90deg, #DC2626, #EF4444);
+    color: white;
+    padding: 12px 0;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.emergency-banner a {
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.emergency-banner i {
+    margin-right: 8px;
+    animation: pulse 2s infinite;
+}
